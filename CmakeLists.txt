@@ -1,0 +1,32 @@
+cmake_minimum_required(VERSION 3.16)
+project(LeonardoTheCube LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+set(CMAKE_WIN32_EXECUTABLE ON)
+
+list(APPEND CMAKE_PREFIX_PATH "${CMAKE_SOURCE_DIR}/SFML-3.0.2")
+
+find_package(SFML 3.0 REQUIRED COMPONENTS System Window Graphics)
+
+add_executable(LeonardoTheCube
+    src/main.cpp
+    src/core/Game.cpp
+    src/core/WindowManager.cpp
+    src/entities/Player.cpp
+)
+
+target_link_libraries(LeonardoTheCube PRIVATE
+    SFML::System
+    SFML::Window
+    SFML::Graphics
+)
+
+target_include_directories(LeonardoTheCube PRIVATE
+    "${CMAKE_SOURCE_DIR}/SFML-3.0.2/include"
+    "${CMAKE_SOURCE_DIR}/src"
+)
+
+message(STATUS "SFML found at: ${SFML_DIR}")

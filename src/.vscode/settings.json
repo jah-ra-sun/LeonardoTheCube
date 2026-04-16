@@ -1,0 +1,19 @@
+{
+    "cmake.configureOnOpen": true,
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.generator": "Ninja",
+    "cmake.buildType": "Debug",
+    "cmake.cmakePath": "cmake",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.cStandard": "c17",
+    "editor.formatOnSave": true,
+    
+    // Специально для g++
+    "cmake.preferredGenerators": ["Ninja"],
+    "C_Cpp.default.compilerPath": "C:/gcc_final/mingw64/bin/g++.exe",          // Linux
+    // Если Windows + MinGW, замени на путь к g++.exe, например:
+    // "C_Cpp.default.compilerPath": "C:/mingw64/bin/g++.exe",
+    "cmake.configureArgs": [
+        "-DCMAKE_CXX_COMPILER=g++"
+    ]
+}

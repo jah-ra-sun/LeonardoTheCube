@@ -1,0 +1,3 @@
+C:/Users/a.zharnikov/LeonardoTheCube/build/CMakeFiles/LeonardoTheCube.dir
+C:/Users/a.zharnikov/LeonardoTheCube/build/CMakeFiles/edit_cache.dir
+C:/Users/a.zharnikov/LeonardoTheCube/build/CMakeFiles/rebuild_cache.dir

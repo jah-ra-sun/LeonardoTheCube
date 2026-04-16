@@ -1,0 +1,3 @@
+C:\gcc_final\mingw64\bin\cmake.exe -E rm -f CMakeFiles\LeonardoTheCube.dir/objects.a
+C:\gcc_final\mingw64\bin\ar.exe qc CMakeFiles\LeonardoTheCube.dir/objects.a @CMakeFiles\LeonardoTheCube.dir\objects1.rsp
+C:\gcc_final\mingw64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\LeonardoTheCube.dir/objects.a -Wl,--no-whole-archive -o LeonardoTheCube.exe -Wl,--out-implib,libLeonardoTheCube.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\LeonardoTheCube.dir\linkLibs.rsp
